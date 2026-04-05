@@ -29,3 +29,49 @@ This repository contains the full system documentation and architecture for a re
 4. Implement data structures from `docs/DATA_MODEL.md`.
 5. Implement AI and workflow from `docs/AI_AGENTIC_DESIGN.md`.
 6. Follow `docs/DEMO_RUNBOOK.md` for final judging demo flow.
+
+## Implemented System Layers
+
+- Backend API: `apps/api`
+- Frontend Web: `apps/web`
+- Mobile App (Expo): `apps/mobile`
+- Shared Types: `packages/shared`
+
+## Quick Start
+
+1. Install dependencies:
+
+```bash
+npm install
+```
+
+2. Start backend API:
+
+```bash
+npm run dev:api
+```
+
+3. Start web frontend (new terminal):
+
+```bash
+npm run dev:web
+```
+
+4. Start mobile app (new terminal):
+
+```bash
+npm run dev:mobile
+```
+
+## API URL
+
+- Default API base URL: `http://localhost:8080/api/v1`
+- Web app is preconfigured for this URL.
+- For physical mobile devices, replace `localhost` in `apps/mobile/App.tsx` with your machine LAN IP.
+
+## Validation Commands
+
+```bash
+npm run typecheck
+npm run build
+```
