@@ -1,0 +1,28 @@
+flowchart LR
+    U[Users: Reporter / Operator / Admin] --> UI[Web or Mobile UI]
+    UI --> API[API Gateway / Backend API]
+
+    API --> RS[Request Service]
+    API --> AIS[AI Service]
+    API --> AG[Agent Orchestrator]
+    API --> DS[Dashboard Service]
+
+    RS --> DB[(PostgreSQL)]
+    RS --> EV[Event Bus / Queue]
+
+    AIS --> LLM[LLM Provider API]
+    AIS --> KB[(Knowledge Base - Optional RAG)]
+
+    AG --> AIS
+    AG --> RS
+    AG --> AL[Alert Service]
+
+    EV --> AL
+    EV --> SLA[SLA Monitor]
+    SLA --> AL
+
+    AL --> NS[Notification Service]
+    NS --> CH[Email/SMS/Push Simulation]
+
+    DS --> DB
+    DS --> AL

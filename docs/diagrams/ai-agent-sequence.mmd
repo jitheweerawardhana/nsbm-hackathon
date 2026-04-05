@@ -1,0 +1,19 @@
+sequenceDiagram
+    actor User
+    participant UI as Frontend UI
+    participant API as Backend API
+    participant AI as AI Service
+    participant REQ as Request Service
+    participant EVT as Event Service
+    participant ALT as Alert Service
+
+    User->>UI: Submit request (category=AUTO, priority=AUTO)
+    UI->>API: POST /requests
+    API->>AI: POST /ai/analyze
+    AI-->>API: category, priority, summary, suggestions
+    API->>REQ: Create request (status=NEW)
+    REQ-->>API: requestId + stored record
+    API->>EVT: Publish RequestCreated event
+    EVT->>ALT: Evaluate critical/SLA rules
+    ALT-->>API: Alert generated if CRITICAL
+    API-->>UI: Created response with AI fields

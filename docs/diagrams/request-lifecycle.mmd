@@ -1,0 +1,10 @@
+stateDiagram-v2
+    [*] --> NEW
+    NEW --> ASSIGNED
+    ASSIGNED --> IN_PROGRESS
+    IN_PROGRESS --> COMPLETED
+
+    NEW --> NEW: update metadata
+    ASSIGNED --> ASSIGNED: reassign owner
+    IN_PROGRESS --> IN_PROGRESS: work logs
+    COMPLETED --> [*]

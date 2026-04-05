@@ -1,0 +1,19 @@
+{
+  "name": "nsbm-smart-service-platform",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm --workspace @nsbm/api run dev",
+    "dev:web": "npm --workspace @nsbm/web run dev",
+    "dev:mobile": "npm --workspace @nsbm/mobile run start",
+    "build": "npm run build -ws",
+    "typecheck": "npm run typecheck -ws"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

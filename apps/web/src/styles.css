@@ -1,0 +1,112 @@
+:root {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #15202b;
+  background: #f4f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  display: grid;
+  gap: 16px;
+}
+
+header h1 {
+  margin: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 14px;
+  border: 1px solid #dbe3ee;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+}
+
+input,
+textarea,
+select,
+button {
+  width: 100%;
+  border: 1px solid #cbd7e7;
+  border-radius: 8px;
+  padding: 10px;
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: #0b67c2;
+  color: #ffffff;
+  border: none;
+}
+
+.table {
+  display: grid;
+  gap: 8px;
+}
+
+.thead,
+.trow {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr 1fr 1fr 2fr;
+  gap: 8px;
+  align-items: center;
+}
+
+.thead {
+  font-weight: 700;
+}
+
+.alert {
+  padding: 8px;
+  border-left: 4px solid #d14343;
+  background: #fff5f5;
+  margin-bottom: 8px;
+}
+
+.chat {
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .thead,
+  .trow {
+    grid-template-columns: 1fr;
+    border: 1px solid #e6edf5;
+    border-radius: 8px;
+    padding: 8px;
+  }
+}

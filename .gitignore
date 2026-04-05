@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.env.*
+coverage/
+.vscode/
+.DS_Store
+apps/mobile/.expo/
+apps/mobile/node_modules/
+apps/web/node_modules/
+apps/api/node_modules/
